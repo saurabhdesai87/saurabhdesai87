@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Saurabh Desai
 
-<!--
-**saurabhdesai87/saurabhdesai87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Agricultural Engineer with professional experience in Natural Resource Management (NRM), watershed development, irrigation systems, and soil & water conservation engineering.
+Currently building expertise in Environmental & Water Resources Engineering through practical projects and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+
+- Environmental Engineering
+- Water Resources Engineering
+- Watershed Management
+- Natural Resource Management
+- Soil & Water Conservation
+
+## Currently Learning
+
+- QGIS
+- Python
+- Git & GitHub
+
+## Connect
+
+- LinkedIn: www.linkedin.com/in/saurabhdesai87
