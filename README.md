@@ -17,7 +17,6 @@ Currently building expertise in Environmental & Water Resources Engineering thro
 
 - QGIS
 - Python
-- Git & GitHub
 
 ## Connect
 
